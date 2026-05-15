@@ -1,0 +1,4 @@
+PySide6
+google-cloud-firestore
+python-barcode
+Pillow
